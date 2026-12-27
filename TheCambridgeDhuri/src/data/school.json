@@ -1,0 +1,30 @@
+{
+  "name": "The Cambridge School, Dhuri",
+  "tagline": "Inspiring Excellence, Building Futures.",
+  "phone": "+91 98765 43210",
+  "email": "admin@thecambridgeschooldhuri.com",
+  "address": "Dhuri, Punjab, India",
+  "stats": [
+    { "value": "2,500+", "label": "Students" },
+    { "value": "Nursery–XII", "label": "Classes" },
+    { "value": "CBSE", "label": "Curriculum" },
+    { "value": "150+", "label": "Dedicated staff" }
+  ],
+  "pillars": [
+    { "icon": "book", "title": "Globally aligned", "subtitle": "curriculum" },
+    { "icon": "sparkles", "title": "Smart learning", "subtitle": "spaces" },
+    { "icon": "trophy", "title": "Sports &", "subtitle": "fitness" },
+    { "icon": "music", "title": "Creative arts", "subtitle": "& activities" },
+    { "icon": "heart", "title": "Values &", "subtitle": "life skills" },
+    { "icon": "sprout", "title": "Holistic", "subtitle": "development" }
+  ],
+  "navigation": [
+    { "label": "Home", "to": "/" },
+    { "label": "About us", "to": "/about" },
+    { "label": "Academics", "to": "/academics" },
+    { "label": "Admissions", "to": "/admissions" },
+    { "label": "Campus life", "to": "/campus-life" },
+    { "label": "Parent corner", "to": "/parent-corner" },
+    { "label": "Contact", "to": "/contact" }
+  ]
+}

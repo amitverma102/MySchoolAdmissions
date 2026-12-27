@@ -1,0 +1,6 @@
+thecambridgeschooldhuri.com, www.thecambridgeschooldhuri.com {
+	root * C:\Sites\CambridgeSchool
+	encode gzip zstd
+	try_files {path} /index.html
+	file_server
+}
